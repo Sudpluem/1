@@ -3,13 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Mini Slot Machine</title>
+    <title>Advanced Slot Machine</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
     <div class="slot-machine">
-        <h1>🎰 LUCKY SLOT 🎰</h1>
+        <h1>🎰 SP SLOT 🎰</h1>
         
         <div class="reels-container">
             <div class="reel" id="reel1">🍒</div>
@@ -17,10 +17,21 @@
             <div class="reel" id="reel3">🍒</div>
         </div>
 
+        <div class="status-panel">
+            <div class="balance">เครดิต: $<span id="balance-val">500</span></div>
+            <div class="current-bet">เดิมพันปัจจุบัน: $<span id="bet-val">10</span></div>
+        </div>
+
+        <div class="bet-selection">
+            <button class="bet-btn" onclick="changeBet(10)">เบท 10</button>
+            <button class="bet-btn" onclick="changeBet(20)">เบท 20</button>
+            <button class="bet-btn" onclick="changeBet(50)">เบท 50</button>
+            <button class="bet-btn" onclick="changeBet(100)">เบท 100</button>
+        </div>
+
         <div class="controls">
-            <div class="balance">เครดิต: $<span id="balance-val">100</span></div>
-            <button id="spin-btn">SPIN! (จ่าย $10)</button>
-            <div id="message" class="message">ขอให้โชคดี!</div>
+            <button id="spin-btn">SPIN!</button>
+            <div id="message" class="message">เลือกเบทแล้วกดสปินเลย!</div>
         </div>
     </div>
 
